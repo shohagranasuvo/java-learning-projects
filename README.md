@@ -1,4 +1,4 @@
-# Java Code
+# Java Learning Code
 
 A collection of Java learning code and examples organized into separate directories.
 
