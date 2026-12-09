@@ -2,6 +2,11 @@
 
 A collection of Java learning code and examples organized into separate directories.
 
+
+## Swing example
+
+![A Java Swing message dialog rendered by the coursework example](docs/screenshots/swing-dialog.png)
+
 ## Contents
 
 Browse the two top-level source directories to find individual examples and exercises.
