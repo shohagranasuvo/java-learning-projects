@@ -2,6 +2,10 @@
 
 A collection of Java learning code and examples organized into separate directories.
 
+[![A number guessing game narrows in on 63, then a round of rock, paper, scissors.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 
 ## Swing example
 
